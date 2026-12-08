@@ -1,0 +1,1 @@
+This code(image_organizer.py) can take all images from a classified folder and organize them into a single Word document following custom classification criteria. It is suitable for sorting and summarizing figures during research.
